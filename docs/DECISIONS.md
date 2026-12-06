@@ -6,6 +6,7 @@
 | DEC-002 | 2026-12-06 | Resolve PRD D-06: independent reviewer is Esteban | Esteban | Recorded deviation, see below |
 | DEC-003 | 2026-12-06 | Once a pinned Spec Kit release is approved (D-05), run its real constitution step and reconcile its output with v1.0.0 | Esteban | Pending D-05; no Spec Kit installed |
 | DEC-004 | 2026-12-06 | Resolve PRD D-02: licence is MIT (`LICENSE`) | Esteban | No third-party code incorporated |
+| DEC-005 | 2026-12-06 | Resolve PRD D-01: target repository is `canstralian/pantheon-lil` (GitHub, private) | Esteban | Initial push of `main`; no CI, releases or publishing |
 
 ## Recorded deviation (DEC-002)
 
