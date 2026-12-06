@@ -15,7 +15,7 @@ This repository is a pre-implementation documentation scaffold. No controller, i
 ## Start here
 
 1. Read [PRD](docs/PRD.md) and [architecture](docs/ARCHITECTURE.md).
-2. Review [constitution seed](docs/CONSTITUTION.md) and [security boundaries](SECURITY.md).
+2. Review [ratified constitution](docs/CONSTITUTION.md) and [security boundaries](SECURITY.md).
 3. Follow the [runbook](docs/RUNBOOK.md) and [Spec Kit handoff](docs/SPEC-KIT.md).
 4. Review the [first feature seed](specs/001-offline-loop/feature-seed.md), [acceptance matrix](docs/ACCEPTANCE.md) and [source register](docs/SOURCES.md).
 

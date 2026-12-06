@@ -23,7 +23,7 @@ Inspect definition → validate inputs → replay fixture observations → inspe
 | ID | Priority | Requirement |
 |---|---|---|
 | FR-01 | Must | Strict, versioned LoopSpec; reject unknown fields, duplicate JSON keys, invalid values and unsupported versions |
-| FR-02 | Must | Bind exact input bytes or explicitly defined canonical digests to the replay receipt |
+| FR-02 | Must | Bind SHA-256 digests of the exact original LoopSpec and fixture bytes to every admitted replay receipt (canonical receipt encoding is separate; see D-03) |
 | FR-03 | Must | Require explicit finite iteration budget and single ordered fixture stream |
 | FR-04 | Must | Evaluate acceptance from structured synthetic observations, not model statements |
 | FR-05 | Must | Deterministically stop on success, no action, blocked, no progress, budget exhaustion or approval required |
@@ -56,4 +56,4 @@ Prefer a standalone Python reference slice with narrow contracts over importing 
 
 ## Open decisions
 
-D-01 target repository or monorepo location; D-02 licence; D-03 final canonical serialisation contract; D-04 production verifier/approval ownership; D-05 Spec Kit version and agent integration; D-06 independent reviewer. D-01 through D-03 and D-05 must be resolved before corresponding implementation work; D-04 blocks live promotion. No inferred approval.
+D-01 target repository or monorepo location; D-02 licence; D-03 final canonical serialisation contract; D-04 production verifier/approval ownership; D-05 Spec Kit version and agent integration; D-06 independent reviewer. D-01 through D-03 and D-05 must be resolved before corresponding implementation work; D-04 blocks live promotion. No inferred approval. Current status is recorded only in the [decision log](DECISIONS.md): D-01 (DEC-005), D-02 (DEC-004), D-05 (DEC-006) and D-06 (DEC-002, with recorded deviation) resolved; D-03 and D-04 open.
