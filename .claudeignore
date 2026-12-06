@@ -1,0 +1,19 @@
+.git/
+
+# From .gitignore (receipts/ intentionally NOT ignored: Claude must read receipts to verify them)
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.env
+.env.*
+
+# Binaries and archives
+*.zip
+*.tar.gz
+*.tgz
+*.whl
+*.pdf
+*.png
+*.jpg
+*.mp4

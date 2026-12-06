@@ -1,0 +1,15 @@
+# Decision log
+
+| ID | Date | Decision | Decided by | Notes |
+|---|---|---|---|---|
+| DEC-001 | 2026-12-06 | Ratify `docs/CONSTITUTION.md` v1.0.0; it replaces the seed text (preserved at `docs/history/CONSTITUTION-seed-v0.md`) and `SHA256SUMS` is regenerated | Esteban | Gate G0 satisfied |
+| DEC-002 | 2026-12-06 | Resolve PRD D-06: independent reviewer is Esteban | Esteban | Recorded deviation, see below |
+| DEC-003 | 2026-12-06 | Once a pinned Spec Kit release is approved (D-05), run its real constitution step and reconcile its output with v1.0.0 | Esteban | Pending D-05; no Spec Kit installed |
+| DEC-004 | 2026-12-06 | Resolve PRD D-02: licence is MIT (`LICENSE`) | Esteban | No third-party code incorporated |
+
+## Recorded deviation (DEC-002)
+
+The constitution ratifier and the independent reviewer are the same person. The reviewer is
+independent of the design author (the seed was agent-generated), but not of the approver.
+Mitigation: reviews must still recompute evidence from pinned inputs rather than accept
+summaries (Principle III). Revisit before any S7/S8 promotion decision.

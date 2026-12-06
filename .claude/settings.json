@@ -1,0 +1,47 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(sha256sum:*)",
+      "Bash(python3 -I -m json.tool:*)",
+      "Bash(python3 -m unittest discover -s tests -v)"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Read(./secrets/)",
+      "Read(./**/*.pem)",
+      "Read(./**/*.key)",
+      "Read(./**/*_rsa)",
+      "Read(./**/id_rsa)",
+      "Read(./**/*.secret)",
+      "Read(./**/*.p12)",
+      "Read(./**/*.pfx)",
+      "Read(./**/credentials*)",
+      "Read(./**/*token*)",
+      "Read(./**/*password*)",
+      "WebFetch",
+      "WebSearch",
+      "Bash(curl:*)",
+      "Bash(wget:*)",
+      "Bash(ssh:*)",
+      "Bash(scp:*)",
+      "Bash(sudo:*)",
+      "Bash(gh:*)",
+      "Bash(git push:*)",
+      "Bash(git remote:*)",
+      "Bash(git fetch:*)",
+      "Bash(git pull:*)",
+      "Bash(git clone:*)",
+      "Bash(pip install:*)",
+      "Bash(pip3 install:*)",
+      "Bash(python3 -m pip:*)",
+      "Bash(uv:*)",
+      "Bash(uvx:*)",
+      "Bash(pipx:*)",
+      "Bash(npm:*)",
+      "Bash(npx:*)",
+      "Bash(specify:*)",
+      "Bash(docker:*)"
+    ]
+  }
+}

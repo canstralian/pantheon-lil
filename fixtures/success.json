@@ -1,0 +1,15 @@
+{
+  "schema": "pantheon.fixture.v1",
+  "loop_id": "ralph-pr-review",
+  "baseline": 3,
+  "observations": [
+    {
+      "status": "VERIFIED",
+      "open_findings": 1
+    },
+    {
+      "status": "VERIFIED",
+      "open_findings": 0
+    }
+  ]
+}

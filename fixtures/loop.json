@@ -1,0 +1,8 @@
+{
+  "schema": "pantheon.loop.v1",
+  "id": "ralph-pr-review",
+  "profile": "offline-fixture",
+  "objective": "zero-open-findings",
+  "max_iterations": 3,
+  "execution_authority": "NOT_GRANTED"
+}
