@@ -7,6 +7,7 @@
 | DEC-003 | 2026-12-06 | Once a pinned Spec Kit release is approved (D-05), run its real constitution step and reconcile its output with v1.0.0 | Esteban | Pending D-05; no Spec Kit installed |
 | DEC-004 | 2026-12-06 | Resolve PRD D-02: licence is MIT (`LICENSE`) | Esteban | No third-party code incorporated |
 | DEC-005 | 2026-12-06 | Resolve PRD D-01: target repository is `canstralian/pantheon-lil` (GitHub, private) | Esteban | Initial push of `main`; no CI, releases or publishing |
+| DEC-006 | 2026-12-06 | Resolve PRD D-05: pin Spec Kit to `github/spec-kit` v1.4.8 (tag object `c205618`, commit `4ffb98d`); constitution step run from that release's `templates/commands/constitution.md` (sha256 `a915ba6a…`) and `constitution-template.md` (sha256 `ce754954…`) | Esteban | Specify CLI not installed; upstream resolver read, not executed (AGENTS.md); no project overrides/presets/extensions |
 
 ## Recorded deviation (DEC-002)
 
