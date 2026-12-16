@@ -1,0 +1,3 @@
+> **ARCHIVED — SUPERSEDED PROPOSAL.** Historical reference only. Constitution v1.1.0 ratified under DEC-007 remains binding. This document grants no authority.
+
+| DEC-006 | 2026-12-06 | Partially resolve PRD D-05 (version only; agent integration remains open): pin Spec Kit to `github/spec-kit` v1.4.8 (tag object `c205618`, commit `4ffb98d`); constitution step run from that release's `templates/commands/constitution.md` (sha256 `a915ba6a…`) and `constitution-template.md` (sha256 `ce754954…`) | Esteban | Specify CLI not installed; upstream resolver read, not executed (AGENTS.md); no project overrides/presets/extensions |

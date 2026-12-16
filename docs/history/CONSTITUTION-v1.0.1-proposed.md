@@ -1,3 +1,5 @@
+> **ARCHIVED — SUPERSEDED PROPOSAL.** Historical reference only. Constitution v1.1.0 ratified under DEC-007 remains binding. This document grants no authority.
+
 <!--
 Sync Impact Report (temporary; remove before committing per Spec Kit v1.4.8 constitution command)
 - Version change: 1.0.0 -> 1.0.1 (PATCH: factual and wording refinements; no principle added,
