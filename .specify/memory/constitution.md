@@ -10,10 +10,12 @@ Sync Impact Report (temporary; remove before committing per Spec Kit v1.4.8 cons
 - Added sections: none
 - Removed sections: "Authority precedence" relocated into Governance (template has no slot);
   content unchanged
-- Factual updates: open decisions now D-03, D-04 only; D-01 (DEC-005), D-02 (DEC-004),
-  D-05 (DEC-006) and D-06 (DEC-002) resolved
+- Factual updates: open decisions now D-03, D-04 and D-05 (agent integration only); D-01
+  (DEC-005), D-02 (DEC-004) and D-06 (DEC-002) resolved; D-05 Spec Kit version pinned (DEC-006)
 - Deferred TODOs: none
-- Dependent files: docs/CONSTITUTION.md still carries v1.0.0 (see Next Actions)
+- Dependent files: docs/CONSTITUTION.md still carries v1.0.0. Before v1.0.1 takes effect, a human
+  MUST choose and record (with the approval) one of: update docs/CONSTITUTION.md to match this
+  text, or repoint AGENTS.md, docs/SPEC-KIT.md and CLAUDE.md to .specify/memory/constitution.md
 -->
 
 # Pantheon LIL Constitution
@@ -161,8 +163,10 @@ checkpoint is not authority; on resume, re-verify digests and approval.
   clarification without semantic change.
 - **Compliance.** Every plan and review MUST include a Constitution Check. Any deviation MUST
   be recorded with justification and approver; unrecorded deviations are defects.
-- **Decisions.** Resolved: D-01 (DEC-005), D-02 (DEC-004), D-05 (DEC-006), D-06 (DEC-002).
-  Open: D-03 (canonical receipt encoding), D-04 (production verifier and approval ownership).
+- **Decisions.** Resolved: D-01 (DEC-005), D-02 (DEC-004), D-06 (DEC-002). Partially resolved:
+  D-05 (Spec Kit version pinned by DEC-006; agent integration not yet selected, so D-05 stays
+  open). Open: D-03 (canonical receipt encoding), D-04 (production verifier and approval
+  ownership).
   Open decisions MUST NOT be inferred as approved.
 - **Ratification (v1.0.0).** Ratified by Esteban under DEC-001. The ratifier is also the
   independent reviewer; this is a recorded deviation (DEC-002). Version 1.0.1 remains a proposal
